@@ -1,0 +1,9 @@
+.book-list {
+  gap: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(1fr));
+
+  @media (min-width: "768px") {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}

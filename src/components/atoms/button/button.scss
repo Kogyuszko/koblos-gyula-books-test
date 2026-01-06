@@ -1,0 +1,77 @@
+.btn {
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  cursor: pointer;
+  user-select: none;
+  text-align: center;
+  text-decoration: none;
+
+  &-primary {
+    background-color: darkgreen;
+    border: 2px solid darkgreen;
+    color: white;
+    &:hover {
+      background-color: green;
+      border-color: green;
+    }
+    &:active {
+      background-color: limegreen;
+      border-color: limegreen;
+    }
+    &:disabled {
+      background-color: lightgray;
+      border-color: lightgray;
+      color: gray;
+      cursor: not-allowed;
+      &:hover {
+        background-color: lightgray;
+        border-color: lightgray;
+        color: gray;
+      }
+    }
+  }
+
+  &-outlined {
+    background-color: transparent;
+    border: 2px solid #757575;
+    color: #212121;
+    &:hover {
+      background-color: #212121;
+      border-color: #212121;
+      color: white;
+    }
+    &:active {
+      background-color: green;
+      border-color: green;
+    }
+    &:disabled {
+      border-color: lightgray;
+      color: gray;
+      cursor: not-allowed;
+      &:hover {
+        border-color: lightgray;
+        background-color: transparent;
+        color: gray;
+      }
+    }
+  }
+
+  &-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+  }
+  &-md {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+  }
+  &-lg {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.125rem;
+  }
+}

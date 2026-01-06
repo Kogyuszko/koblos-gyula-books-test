@@ -1,0 +1,26 @@
+{
+  "pageTitle": "Book Collection",
+  "welcomeMessage": "Welcome to our \"Book Collection\"",
+  "button": {
+    "addBook": "Add Book",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "noBooks": {
+    "title": "No Books Found",
+    "message": "No books available. Please add some books to your collection."
+  },
+  "loading": "Loading...",
+  "show": "Show description",
+  "hide": "Hide description",
+  "defaultAltText": "Book cover",
+  "ariaLabels": {
+    "closeBackdrop": "Close backdrop"
+  },
+  "modal": {
+    "header": {
+      "title": "Add New Book"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+$breakpoints: (
+  "md": 768px,
+  "lg": 1200px,
+);
+
+$loop-count: 20;
+
+// Gap utilities for all sizes
+@for $i from 0 through $loop-count {
+  .gap-#{$i} {
+    gap: #{$i * 0.25}rem;
+  }
+}
+
+// Gap utilities for breakpoints
+@each $breakpoint, $width in $breakpoints {
+  @media (min-width: $width) {
+    @for $i from 0 through $loop-count {
+      .#{$breakpoint}\:gap-#{$i} {
+        gap: #{$i * 0.25}rem;
+      }
+    }
+  }
+}
